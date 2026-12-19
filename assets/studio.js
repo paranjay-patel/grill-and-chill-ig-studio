@@ -14,6 +14,9 @@ async function downloadCanvas(id, filename) {
   if (hadSafe) document.body.classList.remove('show-safe');
   el.style.transform = 'none';
   try {
+    if (document.fonts && document.fonts.ready) {
+      await document.fonts.ready;
+    }
     const dataUrl = await htmlToImage.toPng(el, {
       pixelRatio: 1,
       width: el.offsetWidth,
