@@ -9,18 +9,26 @@ function toggleSafe() {
 
 async function downloadCanvas(id, filename) {
   const el = document.getElementById(id);
-  const prevTransform = el.style.transform;
-  const hadSafe = document.body.classList.contains('show-safe');
-  if (hadSafe) document.body.classList.remove('show-safe');
-  el.style.transform = 'none';
+  const w = el.offsetWidth;
+  const h = el.offsetHeight;
+
+  // Render an unscaled offscreen clone so scaler overflow/transforms never affect export
+  const host = document.createElement('div');
+  host.style.cssText = `position:fixed;left:-99999px;top:0;width:${w}px;height:${h}px;overflow:hidden;z-index:-1;`;
+  const clone = el.cloneNode(true);
+  clone.style.transform = 'none';
+  clone.querySelectorAll('.safe-top,.safe-bot').forEach(n => n.remove());
+  host.appendChild(clone);
+  document.body.appendChild(host);
+
   try {
     if (document.fonts && document.fonts.ready) {
       await document.fonts.ready;
     }
-    const dataUrl = await htmlToImage.toPng(el, {
+    const dataUrl = await htmlToImage.toPng(clone, {
       pixelRatio: 1,
-      width: el.offsetWidth,
-      height: el.offsetHeight,
+      width: w,
+      height: h,
       cacheBust: true
     });
     const a = document.createElement('a');
@@ -28,10 +36,9 @@ async function downloadCanvas(id, filename) {
     a.href = dataUrl;
     a.click();
   } catch (err) {
-    alert('Direct PNG export blocked by local browser file security (file://). Run a local server (python3 -m http.server) or ask me to pre-export PNGs into exports/!');
+    alert('Direct PNG export failed. Please try again or check browser permissions.');
   } finally {
-    el.style.transform = prevTransform;
-    if (hadSafe) document.body.classList.add('show-safe');
+    host.remove();
   }
 }
 
