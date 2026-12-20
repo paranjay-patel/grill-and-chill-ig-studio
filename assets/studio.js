@@ -12,9 +12,9 @@ async function downloadCanvas(id, filename) {
   const w = el.offsetWidth;
   const h = el.offsetHeight;
 
-  // Render an unscaled offscreen clone so scaler overflow/transforms never affect export
+  // Keep offscreen clone inside viewport at opacity:0 so Safari/mobile always paints images & fonts
   const host = document.createElement('div');
-  host.style.cssText = `position:fixed;left:-99999px;top:0;width:${w}px;height:${h}px;overflow:hidden;z-index:-1;`;
+  host.style.cssText = `position:fixed;left:0;top:0;width:${w}px;height:${h}px;opacity:0;pointer-events:none;overflow:hidden;z-index:-9999;`;
   const clone = el.cloneNode(true);
   clone.style.transform = 'none';
   clone.querySelectorAll('.safe-top,.safe-bot').forEach(n => n.remove());
@@ -25,12 +25,10 @@ async function downloadCanvas(id, filename) {
     if (document.fonts && document.fonts.ready) {
       await document.fonts.ready;
     }
-    const dataUrl = await htmlToImage.toPng(clone, {
-      pixelRatio: 1,
-      width: w,
-      height: h,
-      cacheBust: true
-    });
+    const opts = { pixelRatio: 1, width: w, height: h, cacheBust: true };
+    // Warm-up pass ensures Safari/iOS decodes all SVG foreignObject fonts & images
+    await htmlToImage.toPng(clone, opts);
+    const dataUrl = await htmlToImage.toPng(clone, opts);
     const a = document.createElement('a');
     a.download = filename;
     a.href = dataUrl;
