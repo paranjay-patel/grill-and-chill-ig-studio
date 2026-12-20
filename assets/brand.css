@@ -98,7 +98,7 @@
   .st-leg span{display:inline-flex;align-items:center;gap:8px}
   .st-leg .mk{width:20px;height:20px}.st-leg .mk::after{width:9px;height:9px}
   .st-leg .ch{width:22px;height:22px;margin:0}
-  .st-addr{font:600 20px Manrope,sans-serif;color:var(--mute)}
+  .st-addr{font:600 22px Manrope,sans-serif;color:var(--mute)}
 
   /* ================= FEED POST (EXACT 1080 x 1350 PX, 4:5) ================= */
   .post{width:1080px;height:1350px;background:var(--cream);display:flex;flex-direction:column;overflow:hidden}
