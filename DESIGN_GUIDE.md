@@ -38,34 +38,34 @@ Follow every rule below before generating or editing any HTML poster, Feed Post,
 
 ## 3. Pro Graphic Designer Rules (Signature Split Design Language)
 1. **Signature Feed Post Layout (`1080 × 1350 px`, 4:5):**
-   - **Top ~58% (`770px`):** Clean, unobstructed daylight food photograph with ONLY:
+   - **Top (`710px`):** Clean, unobstructed daylight food photograph with ONLY:
      - Top-left: single-line category/status pill (`30px`, e.g., `PURE VEG MEAL`, `HOUSE BESTSELLER`, `20 – 100 GUESTS`)
-     - Top-right: `Grill & Chill` cream logo (`92px` tall)
+     - Top-right: `Grill & Chill` cream logo (`94px` tall)
      - Subtle top-to-bottom gradient scrim so logo & pill stay crisp without darkening the food.
-   - **Bottom ~42% (`590px`):** Solid **Forest Green (`#1C4130`)** panel (no floating cards covering the food!):
-     - Bold white 2-line `Bricolage Grotesque` headline (`64px – 68px`)
-     - Clean 2-line light cream description (`32px – 34px`)
+   - **Bottom (`640px`):** Solid **Forest Green (`#1C4130`)** panel (no floating cards covering the food!):
+     - Bold white 2-line `Bricolage Grotesque` headline (**`70px`**)
+     - Clean 2-line light cream description (**`38px`**)
      - Subtle horizontal divider (`rgba(247,243,234,.2)`)
-     - Bottom row: single-line **CTA / Price pill** (`28px`, `white-space: nowrap`) on the left + **`grillandchill.in`** (`28px`) on the right.
+     - Bottom row: single-line **CTA pill** (**`30px`**, `white-space: nowrap`) on the left + **`grillandchill.in`** (**`30px`**) on the right.
 2. **Signature Promo Story Layout (`1080 × 1920 px`, 9:16):**
-   - Same clean split: **Top `1010px`** unobstructed food photo (pill top-left + cream logo top-right positioned below the `250px` IG top safe zone) + **Bottom `910px`** solid **Forest Green (`#1C4130`)** panel (headline, description, hairline divider, CTA/Link Sticker zone positioned above the `280px` IG bottom safe zone).
+   - Same clean split: **Top `940–1000px`** unobstructed food photo (pill `30px` top-left + cream logo top-right positioned below the `250px` IG top safe zone) + **Bottom `920–980px`** solid **Forest Green (`#1C4130`)** panel (headline `84–100px`, description `38–45px`, hairline divider, CTA / Link Sticker zone `>= 30px` positioned above the `280px` IG bottom safe zone).
 3. **1.5-Second Rule:** One clear hero focus per graphic (never 5 competing messages).
-2. **3-Step Visual Hierarchy:**
-   - **Hero:** Full-bleed daylight food photo (`60–70%` of frame) or bold `Bricolage Grotesque` headline.
-   - **Proof / Value:** Clear `₹` price badge, Veg/Non-Veg square-dot mark, `★` bestseller star, or "What's Inside" item chips.
-   - **Action:** Clean CTA button + `grillandchill.in`.
-3. **Show the Actual Dish:**
-   - Never use generic/random food photos when promoting a specific item (e.g., Thali posts must show a real Indian brass/metal thali platter; Biryani posts must show Matka Biryani; Veg & Non-Veg Thalis must be separate posts).
+4. **3-Step Visual Hierarchy:**
+   - **Hero:** Unobstructed food photo matching the exact headline dish + bold `Bricolage Grotesque` headline.
+   - **Proof / Value:** Clear `₹` price, top pill badge, and crisp menu details.
+   - **Action:** Clean CTA pill + `grillandchill.in`.
+5. **Show the Actual Dish:**
+   - Never use generic/random food photos when promoting a specific item (e.g., Thali posts must show a real Indian brass/metal thali platter; Biryani posts must show Matka Biryani; Butter Chicken posts must show Butter Chicken + Naan; Veg & Non-Veg Thalis must be separate posts).
    - Match the bright natural daylight + oak table + forest-green café aesthetic.
-4. **No Redundant IG Handle:** Do **not** print `@grill.and.chill_` on Instagram graphics (the viewer is already on `@grill.and.chill_`). Keep the URL clean as `grillandchill.in`.
-5. **Keep Graphics Punchy:** Put short scannable lines on the image; put hashtags, full descriptions, and address details in the **Suggested Instagram Caption** box below the card.
-6. **Minimum Font Sizes (Phone-First Readability on `1080px` Canvas):**
-   - Remember: a `1080px` graphic shrinks to `~390px` (`0.36×`) on a phone screen. **NO TEXT should ever be less than `28px`** anywhere on a Post or Story canvas:
-   - **Story Headlines:** `90px – 100px` | **Post Headlines:** `56px – 84px` (`Bricolage Grotesque`, weight `800`)
-   - **Prices / Hero Numbers:** `44px – 56px` (`Bricolage Grotesque`, weight `800`)
-   - **Body / Descriptions:** **`34px – 45px`** (`Manrope`, weight `500–600`)
-   - **Pills / Badges / CTA Buttons:** **`28px – 30px`** (bold, single-line)
-   - **Absolute Floor (`28px`):** Every chip, label, subtext, legend, and footer URL must be **`>= 28px`**. Never go below `28px`.
+6. **No Redundant IG Handle:** Do **not** print `@grill.and.chill_` on Instagram graphics (the viewer is already on `@grill.and.chill_`). Keep the URL clean as `grillandchill.in`.
+7. **Keep Graphics Punchy:** Put short scannable lines on the image; put hashtags, full descriptions, and address details in the **Suggested Instagram Caption** box below the card.
+8. **Minimum Font Sizes (Phone-First Readability on `1080px` Canvas):**
+   - **STRICT RULE: NO TEXT less than `30px`** anywhere on any Post, Promo Story, or Menu Story:
+   - **Feed Post Headline:** **`70px`** (`Bricolage Grotesque`, `800`)
+   - **Feed Post Description:** **`38px`** (`Manrope`, `500`)
+   - **Story Headlines:** **`84px – 100px`** (`Bricolage Grotesque`, `800`)
+   - **Story Descriptions:** **`38px – 45px`** (`Manrope`, `500`)
+   - **Absolute Floor (`30px`):** All pills, CTA buttons, footers, sticker boxes, legends, and menu notes must be **`>= 30px`**. Never go below `30px`.
 
 ---
 

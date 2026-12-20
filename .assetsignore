@@ -2,6 +2,7 @@
 .gitignore
 README.md
 DESIGN_GUIDE.md
+CONTENT_CALENDAR.md
 open-studio.command
 wrangler.jsonc
 .DS_Store
