@@ -100,24 +100,25 @@
   .st-leg .ch{width:22px;height:22px;margin:0}
   .st-addr{font:600 28px Manrope,sans-serif;color:var(--mute)}
 
-  /* ================= FEED POST (EXACT 1080 x 1350 PX, 4:5) ================= */
-  .post{width:1080px;height:1350px;background:var(--cream);display:flex;flex-direction:column;overflow:hidden}
-  .p-photo{position:relative;height:790px;width:100%;overflow:hidden}
-  .p-photo img:first-child{width:100%;height:100%;object-fit:cover}
-  .p-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.5),transparent 35%,transparent 65%,rgba(19,45,33,.35))}
-  .p-badge{position:absolute;top:44px;left:44px;z-index:2;padding:15px 30px;border-radius:99px;font:800 22px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.12em;color:#fff;white-space:nowrap;width:max-content;flex-shrink:0}
-  .bg-orange{background:var(--orange)}.bg-forest{background:var(--forest)}.bg-bronze{background:var(--bronze)}
-  .p-logo{position:absolute;top:34px;right:44px;z-index:2;height:90px;width:auto}
-  .p-body{flex:1;background:var(--forest);color:var(--cream-warm);padding:52px 60px 46px;display:flex;flex-direction:column;justify-content:space-between}
-  .p-title{font:800 68px/1.08 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.02em}
-  .p-sub{font:500 30px/1.45 Manrope,sans-serif;color:rgba(241,231,213,.88);margin-top:16px}
-  .p-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:28px;border-top:2px solid rgba(241,231,213,.2)}
-  .p-cta{display:inline-flex;align-items:center;gap:14px;padding:20px 38px;border-radius:99px;font:800 24px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.05em;white-space:nowrap;width:max-content;flex-shrink:0}
+  /* ================= FEED POST (EXACT 1080 x 1350 PX, 4:5 SIGNATURE SPLIT) ================= */
+  .post{width:1080px;height:1350px;background:var(--forest);display:flex;flex-direction:column;overflow:hidden;font-family:Manrope,sans-serif}
+  .p-photo{position:relative;height:760px;width:100%;overflow:hidden;flex:none}
+  .p-photo > img:first-child{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+  .p-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.48) 0%,transparent 34%,transparent 72%,rgba(28,65,48,.35) 100%)}
+  .p-badge{position:absolute;top:44px;left:48px;z-index:2;padding:16px 32px;border-radius:99px;font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.08em;color:#fff;white-space:nowrap;width:max-content;flex-shrink:0}
+  .bg-orange{background:var(--orange)}.bg-forest{background:var(--forest)}.bg-bronze{background:var(--bronze)}.bg-veg{background:var(--veg)}.bg-nv{background:var(--nv)}
+  .p-logo{position:absolute;top:34px;right:48px;z-index:2;height:94px;width:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
+  .p-body{flex:1;background:var(--forest);color:var(--cream-warm);padding:46px 56px 46px;display:flex;flex-direction:column;justify-content:space-between}
+  .p-title{font:800 66px/1.06 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.02em}
+  .p-sub{font:500 32px/1.4 Manrope,sans-serif;color:rgba(241,231,213,.9)}
+  .p-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;border-top:2px solid rgba(241,231,213,.2)}
+  .p-cta{display:inline-flex;align-items:center;gap:14px;padding:20px 38px;border-radius:99px;font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.04em;white-space:nowrap;width:max-content;flex-shrink:0}
   .p-cta span{white-space:nowrap}
   .cta-orange{background:var(--orange);color:#fff}
   .cta-forest{background:var(--cream-warm);color:var(--forest)}
+  .cta-gold{background:var(--gold);color:var(--forest-deep)}
   .p-sw-pin{height:28px;width:auto;flex-shrink:0}
-  .p-url{font:600 22px/1 Manrope,sans-serif;color:rgba(241,231,213,.82);white-space:nowrap;flex-shrink:0}
+  .p-url{font:600 28px/1 Manrope,sans-serif;color:rgba(241,231,213,.88);white-space:nowrap;flex-shrink:0}
 
   /* Caption Box */
   .cap-box{width:378px;background:#fff;border:1px solid rgba(28,65,48,.12);border-radius:12px;padding:10px}

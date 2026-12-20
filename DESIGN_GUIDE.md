@@ -36,8 +36,18 @@ Follow every rule below before generating or editing any HTML poster, Feed Post,
 
 ---
 
-## 3. Pro Graphic Designer Rules (Purpose-First)
-1. **1.5-Second Rule:** One clear hero focus per graphic (never 5 competing messages).
+## 3. Pro Graphic Designer Rules (Signature Split Design Language)
+1. **Signature Feed Post Layout (`1080 × 1350 px`, 4:5):**
+   - **Top ~58% (`770px`):** Clean, unobstructed daylight food photograph with ONLY:
+     - Top-left: single-line category/status pill (`30px`, e.g., `PURE VEG MEAL`, `HOUSE BESTSELLER`, `20 – 100 GUESTS`)
+     - Top-right: `Grill & Chill` cream logo (`92px` tall)
+     - Subtle top-to-bottom gradient scrim so logo & pill stay crisp without darkening the food.
+   - **Bottom ~42% (`580px`):** Solid **Forest Green (`#1C4130`)** panel (no floating cards covering the food!):
+     - Bold white 2-line `Bricolage Grotesque` headline (`64px – 68px`)
+     - Clean 2-line light cream description (`32px – 34px`)
+     - Subtle horizontal divider (`rgba(247,243,234,.2)`)
+     - Bottom row: single-line **CTA / Price pill** (`28px`, `white-space: nowrap`) on the left + **`grillandchill.in`** (`28px`) on the right.
+2. **1.5-Second Rule:** One clear hero focus per graphic (never 5 competing messages).
 2. **3-Step Visual Hierarchy:**
    - **Hero:** Full-bleed daylight food photo (`60–70%` of frame) or bold `Bricolage Grotesque` headline.
    - **Proof / Value:** Clear `₹` price badge, Veg/Non-Veg square-dot mark, `★` bestseller star, or "What's Inside" item chips.

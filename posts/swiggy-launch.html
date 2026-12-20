@@ -8,32 +8,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
 <link rel="stylesheet" href="../assets/brand.css">
-<style>
-  .sw-post{width:1080px;height:1350px;position:relative;overflow:hidden;background:#132D21;font-family:Manrope,sans-serif;color:#fff}
-  .sw-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
-  .sw-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.62) 0%,rgba(19,45,33,.08) 26%,rgba(19,45,33,.12) 48%,rgba(19,45,33,.92) 72%,rgba(19,45,33,.99) 100%)}
-  .sw-top{position:absolute;top:52px;left:56px;right:56px;display:flex;align-items:center;justify-content:space-between;z-index:2}
-  .sw-pill{display:inline-flex;align-items:center;gap:14px;background:#FC8019;color:#fff;padding:16px 32px;border-radius:99px;font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.08em;white-space:nowrap;box-shadow:0 10px 28px rgba(0,0,0,.28)}
-  .sw-pill img{height:28px;width:auto;flex-shrink:0}
-  .sw-logo{height:94px;width:auto;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
-  .sw-bot{position:absolute;bottom:56px;left:56px;right:56px;z-index:2;display:flex;flex-direction:column;gap:24px}
-  .sw-chips{display:flex;flex-wrap:wrap;gap:12px}
-  .sw-chip{background:rgba(247,243,234,.14);border:1.5px solid rgba(247,243,234,.32);color:#F7F3EA;padding:11px 22px;border-radius:99px;font:700 28px/1 Manrope,sans-serif;letter-spacing:.04em;white-space:nowrap}
-  .sw-h1{font:800 84px/1.02 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.025em}
-  .sw-h1 span{color:#FC8019}
-  .sw-sub{font:500 30px/1.45 Manrope,sans-serif;color:rgba(247,243,234,.88);max-width:860px}
-  .sw-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;border-top:2px solid rgba(247,243,234,.22);margin-top:4px}
-  .sw-cta{display:inline-flex;align-items:center;gap:14px;background:#FC8019;color:#fff;padding:22px 42px;border-radius:99px;font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.06em;white-space:nowrap;width:max-content;flex-shrink:0}
-  .sw-cta img{height:28px;width:auto;flex-shrink:0}
-  .sw-url{font:600 28px/1 Manrope,sans-serif;color:rgba(247,243,234,.84);white-space:nowrap}
-</style>
 </head>
 <body>
   <div class="toolbar">
     <div class="tb-brand">
       <img src="../assets/img/logo-cream.png" alt="Grill & Chill">
       <div>
-        <strong>Post 01 · Now Live on Swiggy (Redesigned)</strong>
+        <strong>Post 01 · Now Live on Swiggy</strong>
         <span>Feed Post &bull; Exact size: 1080×1350 px (4:5 Portrait)</span>
       </div>
     </div>
@@ -49,24 +30,18 @@
           <button class="dl-btn" onclick="downloadCanvas('post-01-swiggy', 'post-01-swiggy.png')">Download PNG</button>
         </div>
         <div class="scaler post-scaler">
-          <div id="post-01-swiggy" class="canvas sw-post">
-            <img src="../assets/img/tandoor_daylight.jpg" class="sw-bg" alt="">
-            <div class="sw-scrim"></div>
-            <div class="sw-top">
-              <div class="sw-pill"><img src="../assets/img/swiggy-pin-white.png" alt=""><span>NOW LIVE ON SWIGGY</span></div>
-              <img src="../assets/img/logo-cream.png" class="sw-logo" alt="Grill & Chill">
+          <div id="post-01-swiggy" class="canvas post">
+            <div class="p-photo">
+              <img src="../assets/img/tandoor_daylight.jpg" alt="">
+              <span class="p-badge bg-orange">NOW LIVE ON SWIGGY</span>
+              <img src="../assets/img/logo-cream.png" class="p-logo" alt="Grill & Chill">
             </div>
-            <div class="sw-bot">
-              <div class="sw-chips">
-                <span class="sw-chip">Charcoal Tikka &amp; Kebabs</span>
-                <span class="sw-chip">Matka Biryani</span>
-                <span class="sw-chip">Punjabi Thalis</span>
-              </div>
-              <h2 class="sw-h1">Craving Tandoor?<br><span>Tap Swiggy.</span></h2>
-              <p class="sw-sub">Freshly grilled to order from our kitchen near VR Mall — delivered hot across Magdalla, Dumas Rd, Vesu &amp; Piplod.</p>
-              <div class="sw-foot">
-                <div class="sw-cta"><img src="../assets/img/swiggy-pin-white.png" alt=""><span>ORDER ON SWIGGY</span></div>
-                <span class="sw-url">grillandchill.in</span>
+            <div class="p-body">
+              <h2 class="p-title">Charcoal Tikka &amp; Kebabs,<br>Delivered Hot</h2>
+              <p class="p-sub">Order Grill &amp; Chill on the Swiggy app — Magdalla, Dumas Rd, Vesu &amp; Piplod.</p>
+              <div class="p-foot">
+                <div class="p-cta cta-orange"><img src="../assets/img/swiggy-pin-white.png" class="p-sw-pin" alt=""><span>ORDER ON SWIGGY</span></div>
+                <div class="p-url">grillandchill.in</div>
               </div>
             </div>
           </div>
