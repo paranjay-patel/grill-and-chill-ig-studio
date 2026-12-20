@@ -142,6 +142,14 @@
 .back-link{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(241,231,213,.35);color:var(--cream-warm);padding:7px 14px;border-radius:99px;font:700 12px Manrope,sans-serif;text-decoration:none}
 .back-link:hover{background:rgba(241,231,213,.14)}
 
+/* Posted Checkmark & Filter */
+.hub-card-wrap{position:relative;display:flex;flex-direction:column}
+.hub-card-wrap.is-posted{display:none}
+body.show-posted .hub-card-wrap.is-posted{display:flex;opacity:.62}
+.post-check{display:inline-flex;align-items:center;gap:6px;margin-top:8px;align-self:flex-start;background:#fff;border:1px solid rgba(28,65,48,.18);color:var(--forest);padding:6px 12px;border-radius:99px;font:700 11px Manrope,sans-serif;cursor:pointer;transition:.15s}
+.post-check:hover{border-color:var(--forest);background:var(--cream)}
+.hub-card-wrap.is-posted .post-check{background:var(--forest);color:var(--cream-warm);border-color:var(--forest)}
+
 /* Exact pixel export mode (used by ?export=<id>) */
 body.export-mode{margin:0;padding:0;background:transparent;overflow:hidden}
 body.export-mode .export-target{position:fixed!important;top:0!important;left:0!important;transform:none!important;margin:0!important;border-radius:0!important;box-shadow:none!important;z-index:9999!important}

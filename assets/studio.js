@@ -61,3 +61,51 @@ function copyCap(btn) {
   document.body.innerHTML = '';
   document.body.appendChild(el);
 })();
+
+// Hub "Mark as Posted" checklist (persisted in localStorage + default data-posted)
+(function () {
+  const KEY = 'gc_posted_v1';
+  const cards = document.querySelectorAll('.hub-card-wrap[data-id]');
+  if (!cards.length) return;
+
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+
+  function syncUI() {
+    let postedCount = 0;
+    cards.forEach(wrap => {
+      const id = wrap.dataset.id;
+      const isDone = id in saved ? saved[id] : wrap.dataset.posted === 'true';
+      wrap.classList.toggle('is-posted', isDone);
+      const btn = wrap.querySelector('.post-check');
+      if (btn) btn.textContent = isDone ? '✓ Posted (Undo)' : '○ Mark as Posted';
+      if (isDone) postedCount++;
+    });
+    const toggleBtn = document.getElementById('posted-toggle');
+    if (toggleBtn) {
+      const showing = document.body.classList.contains('show-posted');
+      toggleBtn.textContent = showing ? `Hide Posted (${postedCount})` : `Show Posted (${postedCount})`;
+    }
+  }
+
+  cards.forEach(wrap => {
+    const btn = wrap.querySelector('.post-check');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const id = wrap.dataset.id;
+      const cur = id in saved ? saved[id] : wrap.dataset.posted === 'true';
+      saved[id] = !cur;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      syncUI();
+    });
+  });
+
+  window.togglePosted = function () {
+    const on = document.body.classList.toggle('show-posted');
+    const toggleBtn = document.getElementById('posted-toggle');
+    if (toggleBtn) toggleBtn.classList.toggle('active', on);
+    syncUI();
+  };
+
+  syncUI();
+})();

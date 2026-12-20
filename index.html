@@ -18,14 +18,15 @@
       </div>
     </div>
     <div class="tb-controls">
+      <button class="opt-btn" id="posted-toggle" onclick="togglePosted()">Show Posted (1)</button>
       <a href="menu/index.html" class="tab-btn active" style="text-decoration:none">Open Menu Stories (14)</a>
     </div>
   </div>
 
   <div class="container">
     <div class="hint">
-      <strong>One-click PNG exports:</strong> Open any Menu Slide, Feed Post, or Promo Story and click <strong>Download PNG</strong> for exact Instagram-resolution images (no screenshots needed).
-      Safe-zone rules built into every Story: <strong>250px top</strong>, <strong>280px bottom</strong>, <strong>76px sides</strong>.
+      <strong>One-click PNG exports:</strong> Open any Menu Slide, Feed Post, or Promo Story and click <strong>Download PNG</strong> for exact Instagram-resolution images.
+      Click <strong>○ Mark as Posted</strong> after uploading to hide finished posts from your queue (toggle <strong>Show Posted</strong> anytime to view them again).
     </div>
 
     <div class="hub-section">
@@ -42,72 +43,100 @@
     </div>
 
     <div class="hub-section">
-      <h2>Feed Posts (7)</h2>
+      <h2>Feed Posts</h2>
       <span>1080×1350 px &bull; 4:5 Portrait</span>
     </div>
     <div class="hub-grid">
-      <a class="hub-card" href="posts/swiggy-launch.html">
-        <span class="hub-tag tag-orange">Post 01 &bull; Redesigned</span>
-        <h3>Now Live on Swiggy</h3>
-        <p>Full-bleed charcoal tikka poster with Swiggy badge, delivery areas, and orange CTA.</p>
-        <div class="hub-meta"><span>posts/swiggy-launch.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="posts/thali-combo.html">
-        <span class="hub-tag tag-forest">Post 02 &bull; Meals</span>
-        <h3>Signature Thalis</h3>
-        <p>Veg. Panjabi Thali ₹150 &amp; Non-Veg. Thali ₹290 highlight post with daylight food photo and caption.</p>
-        <div class="hub-meta"><span>posts/thali-combo.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="posts/catering.html">
-        <span class="hub-tag tag-bronze">Post 03 &bull; Events</span>
-        <h3>Small-Party Catering</h3>
-        <p>Punjabi &amp; Indo-Chinese packages for 20–100 guests starting at ₹200/plate across Surat.</p>
-        <div class="hub-meta"><span>posts/catering.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="posts/tiffin.html">
-        <span class="hub-tag tag-forest">Post 04 &bull; Daily</span>
-        <h3>Daily Tiffin Service</h3>
-        <p>Weekly Trial ₹899 &amp; Monthly Saver ₹3,299 homestyle office &amp; home tiffin post.</p>
-        <div class="hub-meta"><span>posts/tiffin.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="posts/matka-biryani.html">
-        <span class="hub-tag tag-bronze">Post 05 &bull; Dish Spotlight</span>
-        <h3>Matka Chicken Biryani</h3>
-        <p>Full-bleed clay-pot biryani photo with floating ₹350 bestseller card and Veg/Paneer prices.</p>
-        <div class="hub-meta"><span>posts/matka-biryani.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="posts/indo-chinese.html">
-        <span class="hub-tag tag-forest">Post 06 &bull; Wok Spotlight</span>
-        <h3>Wok-Tossed Indo-Chinese</h3>
-        <p>Warm cream editorial frame featuring Paneer Chilli (₹170), Hakka Noodles (₹130) &amp; Chicken Triple Rice (₹280).</p>
-        <div class="hub-meta"><span>posts/indo-chinese.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="posts/visit-us.html">
-        <span class="hub-tag tag-forest">Post 07 &bull; Dine-In &amp; Hours</span>
-        <h3>Visit Us Near VR Mall</h3>
-        <p>Interior daylight photo with daily timings (11–4 &amp; 6–11), Magdalla location &amp; pre-order number.</p>
-        <div class="hub-meta"><span>posts/visit-us.html</span><span>Open &rarr;</span></div>
-      </a>
+      <div class="hub-card-wrap" data-id="post-01-swiggy" data-posted="true">
+        <a class="hub-card" href="posts/swiggy-launch.html">
+          <span class="hub-tag tag-orange">Post 01 &bull; Swiggy</span>
+          <h3>Now Live on Swiggy</h3>
+          <p>Full-bleed charcoal tikka poster with Swiggy badge, delivery areas, and orange CTA.</p>
+          <div class="hub-meta"><span>posts/swiggy-launch.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="post-02-thalis">
+        <a class="hub-card" href="posts/thali-combo.html">
+          <span class="hub-tag tag-forest">Post 02 &bull; Meals</span>
+          <h3>Signature Thalis</h3>
+          <p>Veg. Panjabi Thali ₹150 &amp; Non-Veg. Thali ₹290 highlight post with daylight food photo and caption.</p>
+          <div class="hub-meta"><span>posts/thali-combo.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="post-03-catering">
+        <a class="hub-card" href="posts/catering.html">
+          <span class="hub-tag tag-bronze">Post 03 &bull; Events</span>
+          <h3>Small-Party Catering</h3>
+          <p>Punjabi &amp; Indo-Chinese packages for 20–100 guests starting at ₹200/plate across Surat.</p>
+          <div class="hub-meta"><span>posts/catering.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="post-04-tiffin">
+        <a class="hub-card" href="posts/tiffin.html">
+          <span class="hub-tag tag-forest">Post 04 &bull; Daily</span>
+          <h3>Daily Tiffin Service</h3>
+          <p>Weekly Trial ₹899 &amp; Monthly Saver ₹3,299 homestyle office &amp; home tiffin post.</p>
+          <div class="hub-meta"><span>posts/tiffin.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="post-05-matka">
+        <a class="hub-card" href="posts/matka-biryani.html">
+          <span class="hub-tag tag-bronze">Post 05 &bull; Dish Spotlight</span>
+          <h3>Matka Chicken Biryani</h3>
+          <p>Full-bleed clay-pot biryani photo with floating ₹350 bestseller card and Veg/Paneer prices.</p>
+          <div class="hub-meta"><span>posts/matka-biryani.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="post-06-chinese">
+        <a class="hub-card" href="posts/indo-chinese.html">
+          <span class="hub-tag tag-forest">Post 06 &bull; Wok Spotlight</span>
+          <h3>Wok-Tossed Indo-Chinese</h3>
+          <p>Warm cream editorial frame featuring Paneer Chilli (₹170), Hakka Noodles (₹130) &amp; Chicken Triple Rice (₹280).</p>
+          <div class="hub-meta"><span>posts/indo-chinese.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="post-07-visit">
+        <a class="hub-card" href="posts/visit-us.html">
+          <span class="hub-tag tag-forest">Post 07 &bull; Dine-In &amp; Hours</span>
+          <h3>Visit Us Near VR Mall</h3>
+          <p>Interior daylight photo with daily timings (11–4 &amp; 6–11), Magdalla location &amp; pre-order number.</p>
+          <div class="hub-meta"><span>posts/visit-us.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
     </div>
 
     <div class="hub-section">
-      <h2>Promo Stories &amp; Dish Spotlights (2)</h2>
+      <h2>Promo Stories &amp; Dish Spotlights</h2>
       <span>1080×1920 px &bull; 9:16 Vertical</span>
     </div>
     <div class="hub-grid">
-      <a class="hub-card" href="stories/swiggy-story.html">
-        <span class="hub-tag tag-orange">Story 01 &bull; Delivery</span>
-        <h3>Swiggy Launch Story</h3>
-        <p>Full-bleed vertical story with a dedicated spot for your Instagram Link Sticker.</p>
-        <div class="hub-meta"><span>stories/swiggy-story.html</span><span>Open &rarr;</span></div>
-      </a>
-      <a class="hub-card" href="stories/matka-spotlight.html">
-        <span class="hub-tag tag-bronze">Story 02 &bull; Dish Spotlight</span>
-        <h3>Matka Biryani Story</h3>
-        <p>Tonight's Pick clay-pot biryani spotlight with ₹350 price card and safe-zone margins.</p>
-        <div class="hub-meta"><span>stories/matka-spotlight.html</span><span>Open &rarr;</span></div>
-      </a>
+      <div class="hub-card-wrap" data-id="story-promo-swiggy">
+        <a class="hub-card" href="stories/swiggy-story.html">
+          <span class="hub-tag tag-orange">Story 01 &bull; Delivery</span>
+          <h3>Swiggy Launch Story</h3>
+          <p>Full-bleed vertical story with a dedicated spot for your Instagram Link Sticker.</p>
+          <div class="hub-meta"><span>stories/swiggy-story.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
+      <div class="hub-card-wrap" data-id="story-promo-matka">
+        <a class="hub-card" href="stories/matka-spotlight.html">
+          <span class="hub-tag tag-bronze">Story 02 &bull; Dish Spotlight</span>
+          <h3>Matka Biryani Story</h3>
+          <p>Tonight's Pick clay-pot biryani spotlight with ₹350 price card and safe-zone margins.</p>
+          <div class="hub-meta"><span>stories/matka-spotlight.html</span><span>Open &rarr;</span></div>
+        </a>
+        <button class="post-check" type="button">○ Mark as Posted</button>
+      </div>
     </div>
   </div>
+<script src="assets/studio.js"></script>
 </body>
 </html>
