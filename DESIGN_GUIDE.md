@@ -47,6 +47,13 @@ Follow every rule below before generating or editing any HTML poster, Feed Post,
    - Match the bright natural daylight + oak table + forest-green café aesthetic.
 4. **No Redundant IG Handle:** Do **not** print `@grill.and.chill_` on Instagram graphics (the viewer is already on `@grill.and.chill_`). Keep the URL clean as `grillandchill.in`.
 5. **Keep Graphics Punchy:** Put short scannable lines on the image; put hashtags, full descriptions, and address details in the **Suggested Instagram Caption** box below the card.
+6. **Minimum Font Sizes (Phone-First Readability on `1080px` Canvas):**
+   - Remember: a `1080px` graphic shrinks to `~390px` (`0.36×`) on a phone screen. Never use tiny text that strains the eyes:
+   - **Headlines / Dish Titles:** `52px – 90px` (`Bricolage Grotesque`, weight `800`)
+   - **Prices / Hero Numbers:** `40px – 56px` (`Bricolage Grotesque`, weight `800`)
+   - **Body / Descriptions / Menu Items:** **`28px – 34px`** (`Manrope`, weight `500–600`) — never smaller than `26px` for key info
+   - **Pills / CTA Buttons / Chips:** `20px – 26px` (bold, uppercase or high-contrast)
+   - **Absolute Floor (`20px`):** Only for secondary footer URL (`grillandchill.in`) or legend notes — **never** go below `20px` anywhere on a Post or Story.
 
 ---
 
