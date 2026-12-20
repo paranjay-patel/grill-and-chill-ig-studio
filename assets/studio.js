@@ -62,50 +62,99 @@ function copyCap(btn) {
   document.body.appendChild(el);
 })();
 
-// Hub "Mark as Posted" checklist (persisted in localStorage + default data-posted)
+// Mobile App Hub controller (Tabs + To Post / Posted Filter + localStorage)
 (function () {
   const KEY = 'gc_posted_v1';
-  const cards = document.querySelectorAll('.hub-card-wrap[data-id]');
+  const cards = Array.from(document.querySelectorAll('.app-card[data-id]'));
   if (!cards.length) return;
 
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
 
-  function syncUI() {
-    let postedCount = 0;
-    cards.forEach(wrap => {
-      const id = wrap.dataset.id;
-      const isDone = id in saved ? saved[id] : wrap.dataset.posted === 'true';
-      wrap.classList.toggle('is-posted', isDone);
-      const btn = wrap.querySelector('.post-check');
-      if (btn) btn.textContent = isDone ? '✓ Posted (Undo)' : '○ Mark as Posted';
-      if (isDone) postedCount++;
+  let activeTab = 'posts';     // 'posts' | 'stories' | 'menu'
+  let filterMode = 'todo';     // 'todo' | 'posted'
+
+  function isPosted(card) {
+    const id = card.dataset.id;
+    return id in saved ? saved[id] : card.dataset.posted === 'true';
+  }
+
+  function render() {
+    let todoPosts = 0, todoStories = 0, postedTabCount = 0, totalPosted = 0;
+
+    cards.forEach(card => {
+      const done = isPosted(card);
+      const tab = card.dataset.tab;
+      card.classList.toggle('is-posted', done);
+      const btn = card.querySelector('.post-check');
+      if (btn) btn.textContent = done ? '✓ Posted' : 'Mark Posted';
+
+      if (done) totalPosted++;
+      if (tab === 'posts' && !done) todoPosts++;
+      if (tab === 'stories' && !done) todoStories++;
+
+      const show = (tab === activeTab) && (filterMode === 'posted' ? done : !done);
+      card.classList.toggle('is-hidden', !show);
+      if (tab === activeTab && done) postedTabCount++;
     });
-    const toggleBtn = document.getElementById('posted-toggle');
-    if (toggleBtn) {
-      const showing = document.body.classList.contains('show-posted');
-      toggleBtn.textContent = showing ? `Hide Posted (${postedCount})` : `Show Posted (${postedCount})`;
+
+    // Tab panels
+    document.getElementById('seg-bar').classList.toggle('hidden', activeTab === 'menu');
+    document.getElementById('list-cards').classList.toggle('hidden', activeTab === 'menu');
+    document.getElementById('tab-menu').classList.toggle('hidden', activeTab !== 'menu');
+
+    // Counts
+    const bp = document.getElementById('badge-posts');
+    const bs = document.getElementById('badge-stories');
+    if (bp) { bp.textContent = todoPosts; bp.classList.toggle('hidden', todoPosts === 0); }
+    if (bs) { bs.textContent = todoStories; bs.classList.toggle('hidden', todoStories === 0); }
+
+    const todoTabCount = activeTab === 'posts' ? todoPosts : todoStories;
+    const segTodo = document.getElementById('seg-todo');
+    const segPosted = document.getElementById('seg-posted');
+    if (segTodo) segTodo.textContent = `Ready to Post (${todoTabCount})`;
+    if (segPosted) segPosted.textContent = `Posted (${postedTabCount})`;
+
+    const pill = document.getElementById('header-count');
+    if (pill) pill.textContent = `${totalPosted} Posted`;
+
+    // Empty state
+    const emptyEl = document.getElementById('app-empty');
+    if (emptyEl && activeTab !== 'menu') {
+      const visibleCount = filterMode === 'posted' ? postedTabCount : todoTabCount;
+      emptyEl.classList.toggle('hidden', visibleCount > 0);
     }
   }
 
-  cards.forEach(wrap => {
-    const btn = wrap.querySelector('.post-check');
+  cards.forEach(card => {
+    const btn = card.querySelector('.post-check');
     if (!btn) return;
-    btn.addEventListener('click', () => {
-      const id = wrap.dataset.id;
-      const cur = id in saved ? saved[id] : wrap.dataset.posted === 'true';
-      saved[id] = !cur;
-      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
-      syncUI();
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = card.dataset.id;
+      saved[id] = !isPosted(card);
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (err) {}
+      render();
     });
   });
 
-  window.togglePosted = function () {
-    const on = document.body.classList.toggle('show-posted');
-    const toggleBtn = document.getElementById('posted-toggle');
-    if (toggleBtn) toggleBtn.classList.toggle('active', on);
-    syncUI();
+  window.switchTab = function (tab, btn) {
+    activeTab = tab;
+    filterMode = 'todo';
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('seg-todo').classList.add('active');
+    document.getElementById('seg-posted').classList.remove('active');
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  syncUI();
+  window.setFilter = function (mode, btn) {
+    filterMode = mode;
+    document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    render();
+  };
+
+  render();
 })();
