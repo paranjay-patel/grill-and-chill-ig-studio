@@ -11,18 +11,19 @@
 <style>
   .ss-story{width:1080px;height:1920px;position:relative;overflow:hidden;background:#132D21;color:#fff;font-family:Manrope,sans-serif}
   .ss-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
-  .ss-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.72) 0%,rgba(19,45,33,.12) 26%,rgba(19,45,33,.16) 52%,rgba(19,45,33,.94) 76%,rgba(19,45,33,.99) 100%)}
+  .ss-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.72) 0%,rgba(19,45,33,.12) 26%,rgba(19,45,33,.18) 50%,rgba(19,45,33,.94) 75%,rgba(19,45,33,.99) 100%)}
   .ss-inner{position:relative;z-index:2;height:100%;padding:250px 76px 280px;display:flex;flex-direction:column;justify-content:space-between}
   .ss-top{display:flex;align-items:center;justify-content:space-between}
   .ss-logo{height:106px;width:auto}
-  .ss-pill{display:inline-flex;align-items:center;gap:14px;background:#FC8019;color:#fff;padding:16px 32px;border-radius:99px;font:800 24px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.08em;white-space:nowrap}
+  .ss-pill{display:inline-flex;align-items:center;gap:14px;background:#FC8019;color:#fff;padding:16px 32px;border-radius:99px;font:800 24px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.08em;white-space:nowrap;width:max-content;flex-shrink:0}
   .ss-pill img{height:28px;width:auto;flex-shrink:0}
-  .ss-bot{display:flex;flex-direction:column;gap:28px}
-  .ss-h1{font:800 94px/1.02 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.025em}
+  .ss-bot{display:flex;flex-direction:column;gap:26px}
+  .ss-h1{font:800 88px/1.02 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.025em}
   .ss-h1 span{color:#FC8019}
-  .ss-sub{font:500 34px/1.45 Manrope,sans-serif;color:rgba(247,243,234,.9)}
-  .ss-sticker-hint{border:2.5px dashed rgba(252,128,25,.7);background:rgba(252,128,25,.14);border-radius:24px;padding:28px 34px;text-align:center;font:700 26px/1.3 Manrope,sans-serif;color:#F7F3EA}
-  .ss-sticker-hint small{display:block;font-size:21px;font-weight:500;opacity:.82;margin-top:6px}
+  .ss-sub{font:500 32px/1.45 Manrope,sans-serif;color:rgba(247,243,234,.9)}
+  .ss-sticker-zone{border:3px dashed rgba(252,128,25,.85);background:rgba(252,128,25,.14);border-radius:26px;padding:34px 36px;text-align:center;font:700 26px/1.3 Manrope,sans-serif;color:#F7F3EA}
+  .ss-sticker-zone small{display:block;font-size:21px;font-weight:500;opacity:.85;margin-top:6px}
+  .ss-foot{font:600 22px/1 Manrope,sans-serif;color:rgba(247,243,234,.75);text-align:center}
 </style>
 </head>
 <body>
@@ -30,7 +31,7 @@
     <div class="tb-brand">
       <img src="../assets/img/logo-cream.png" alt="Grill & Chill">
       <div>
-        <strong>Promo Story · Now Live on Swiggy</strong>
+        <strong>Story 01 · Now Live on Swiggy</strong>
         <span>Story &bull; Exact size: 1080×1920 px (9:16)</span>
       </div>
     </div>
@@ -41,12 +42,13 @@
   </div>
   <div class="container">
     <div class="hint">
-      <strong>Pro Tip:</strong> When posting this Story on Instagram, place your <strong>Swiggy Link Sticker</strong> right inside the dashed orange box!
+      <strong>How to add your clickable Swiggy link in Instagram Story:</strong>
+      Download this PNG &rarr; open Instagram Story &rarr; tap the <strong>Sticker icon (😊)</strong> at top &rarr; choose <strong>LINK</strong> &rarr; paste the Swiggy URL below &rarr; place the sticker right over the orange dashed box!
     </div>
     <div class="grid">
       <div class="card-wrap">
         <div class="card-bar">
-          <span class="card-label">Story · Swiggy Launch <small>1080×1920</small></span>
+          <span class="card-label">Story 01 · Now Live on Swiggy <small>1080×1920</small></span>
           <button class="dl-btn" onclick="downloadCanvas('story-promo-swiggy', 'story-promo-swiggy.png')">Download PNG</button>
         </div>
         <div class="scaler story-scaler">
@@ -57,19 +59,27 @@
             <div class="ss-inner">
               <div class="ss-top">
                 <img src="../assets/img/logo-cream.png" class="ss-logo" alt="Grill & Chill">
-                <div class="ss-pill"><img src="../assets/img/swiggy-pin-white.png" alt=""><span>ON SWIGGY</span></div>
+                <div class="ss-pill"><img src="../assets/img/swiggy-pin-white.png" alt=""><span>NOW LIVE ON SWIGGY</span></div>
               </div>
               <div class="ss-bot">
-                <h2 class="ss-h1">Order Hot<br><span>On Swiggy</span></h2>
-                <p class="ss-sub">Tandoori Tikka, Butter Chicken, Matka Biryani &amp; Thalis — delivered fresh across Magdalla, Vesu &amp; Piplod.</p>
-                <div class="ss-sticker-hint">
-                  TAP TO ORDER ON SWIGGY
-                  <small>Add your Instagram Link Sticker here</small>
+                <h2 class="ss-h1">Order Online<br><span>On Swiggy</span></h2>
+                <p class="ss-sub">Tandoori Tikka, Butter Chicken, Matka Biryani &amp; Thalis — delivered hot across Magdalla, Vesu &amp; Piplod.</p>
+                <div class="ss-sticker-zone">
+                  PLACE SWIGGY LINK STICKER HERE
+                  <small>Tap above to order directly on Swiggy</small>
                 </div>
+                <div class="ss-foot">Near VR Mall, Magdalla, Surat &bull; 11 AM–4 PM &amp; 6 PM–11 PM</div>
               </div>
             </div>
             <div class="safe-bot">IG Bottom Safe Zone (Send Message Bar)</div>
           </div>
+        </div>
+        <div class="cap-box" style="width:324px">
+          <div class="cap-head">
+            <span>Swiggy Link (Paste in IG Link Sticker)</span>
+            <button class="copy-btn" onclick="copyCap(this)">Copy Link</button>
+          </div>
+          <textarea readonly style="height:56px">https://www.swiggy.com/city/surat/grill-and-chill-piplod-rest1492850</textarea>
         </div>
       </div>
     </div>
