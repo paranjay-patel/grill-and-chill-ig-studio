@@ -9,21 +9,21 @@
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
 <link rel="stylesheet" href="../assets/brand.css">
 <style>
-  .ss-story{width:1080px;height:1920px;position:relative;overflow:hidden;background:#132D21;color:#fff;font-family:Manrope,sans-serif}
-  .ss-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
-  .ss-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.72) 0%,rgba(19,45,33,.12) 26%,rgba(19,45,33,.18) 50%,rgba(19,45,33,.94) 75%,rgba(19,45,33,.99) 100%)}
-  .ss-inner{position:relative;z-index:2;height:100%;padding:250px 76px 280px;display:flex;flex-direction:column;justify-content:space-between}
-  .ss-top{display:flex;align-items:center;justify-content:space-between}
-  .ss-logo{height:106px;width:auto}
+  .ss-story{width:1080px;height:1920px;background:#1C4130;color:#fff;display:flex;flex-direction:column;overflow:hidden;position:relative;font-family:Manrope,sans-serif}
+  .ss-photo{position:relative;height:940px;width:100%;overflow:hidden;flex:none}
+  .ss-photo > img:first-child{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .ss-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.58) 0%,transparent 42%,rgba(28,65,48,.35) 100%)}
+  .ss-top{position:absolute;top:250px;left:64px;right:64px;z-index:2;display:flex;align-items:center;justify-content:space-between}
   .ss-pill{display:inline-flex;align-items:center;gap:14px;background:#FC8019;color:#fff;padding:18px 34px;border-radius:99px;font:800 30px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.06em;white-space:nowrap;width:max-content;flex-shrink:0}
-  .ss-pill img{height:32px;width:auto;flex-shrink:0}
-  .ss-bot{display:flex;flex-direction:column;gap:26px}
+  .ss-pill img{height:30px;width:auto;flex-shrink:0}
+  .ss-logo{height:102px;width:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
+  .ss-body{flex:1;background:#1C4130;padding:48px 64px 280px;display:flex;flex-direction:column;justify-content:space-between}
   .ss-h1{font:800 100px/1.02 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.025em}
   .ss-h1 span{color:#FC8019}
-  .ss-sub{font:500 45px/1.32 Manrope,sans-serif;color:rgba(247,243,234,.92)}
-  .ss-sticker-zone{border:3px dashed rgba(252,128,25,.85);background:rgba(252,128,25,.14);border-radius:26px;padding:30px 32px;text-align:center;font:700 28px/1.3 Manrope,sans-serif;color:#F7F3EA}
-  .ss-sticker-zone small{display:block;font-size:28px;font-weight:500;opacity:.88;margin-top:6px}
-  .ss-foot{font:600 28px/1.25 Manrope,sans-serif;color:rgba(247,243,234,.82);text-align:center}
+  .ss-sub{font:500 45px/1.28 Manrope,sans-serif;color:rgba(247,243,234,.92)}
+  .ss-sticker-zone{border:3px dashed rgba(252,128,25,.85);background:rgba(252,128,25,.14);border-radius:26px;padding:24px 32px;text-align:center;font:700 28px/1.3 Manrope,sans-serif;color:#F7F3EA}
+  .ss-sticker-zone small{display:block;font-size:28px;font-weight:500;opacity:.88;margin-top:4px}
+  .ss-foot{display:flex;align-items:center;justify-content:space-between;padding-top:22px;border-top:2px solid rgba(247,243,234,.2);font:600 28px/1 Manrope,sans-serif;color:rgba(247,243,234,.85)}
 </style>
 </head>
 <body>
@@ -54,21 +54,23 @@
         <div class="scaler story-scaler">
           <div id="story-promo-swiggy" class="canvas ss-story">
             <div class="safe-top">IG Top Safe Zone (Username / Progress)</div>
-            <img src="../assets/img/tandoor_daylight.jpg" class="ss-bg" alt="">
-            <div class="ss-scrim"></div>
-            <div class="ss-inner">
+            <div class="ss-photo">
+              <img src="../assets/img/tandoor_daylight.jpg" alt="">
               <div class="ss-top">
-                <img src="../assets/img/logo-cream.png" class="ss-logo" alt="Grill & Chill">
                 <div class="ss-pill"><img src="../assets/img/swiggy-pin-white.png" alt=""><span>NOW LIVE ON SWIGGY</span></div>
+                <img src="../assets/img/logo-cream.png" class="ss-logo" alt="Grill & Chill">
               </div>
-              <div class="ss-bot">
-                <h2 class="ss-h1">Order Online<br><span>On Swiggy</span></h2>
-                <p class="ss-sub">Tandoori Tikka, Butter Chicken, Matka Biryani &amp; Thalis — delivered hot across Magdalla, Vesu &amp; Piplod.</p>
-                <div class="ss-sticker-zone">
-                  PLACE SWIGGY LINK STICKER HERE
-                  <small>Tap above to order directly on Swiggy</small>
-                </div>
-                <div class="ss-foot">Near VR Mall, Magdalla, Surat &bull; 11 AM–4 PM &amp; 6 PM–11 PM</div>
+            </div>
+            <div class="ss-body">
+              <h2 class="ss-h1">Order Online<br><span>On Swiggy</span></h2>
+              <p class="ss-sub">Charcoal Tikka, Matka Biryani &amp; Thalis — delivered hot across Surat.</p>
+              <div class="ss-sticker-zone">
+                PLACE SWIGGY LINK STICKER HERE
+                <small>Tap above to order on Swiggy</small>
+              </div>
+              <div class="ss-foot">
+                <span>11–4 &amp; 6–11 PM Daily</span>
+                <span>grillandchill.in</span>
               </div>
             </div>
             <div class="safe-bot">IG Bottom Safe Zone (Send Message Bar)</div>

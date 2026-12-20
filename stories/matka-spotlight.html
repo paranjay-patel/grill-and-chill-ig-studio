@@ -9,23 +9,20 @@
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
 <link rel="stylesheet" href="../assets/brand.css">
 <style>
-  .ms-story{width:1080px;height:1920px;position:relative;overflow:hidden;background:#132D21;font-family:Manrope,sans-serif}
-  .ms-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
-  .ms-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.66) 0%,transparent 28%,rgba(19,45,33,.36) 60%,rgba(19,45,33,.92) 100%)}
-  .ms-inner{position:relative;z-index:2;height:100%;padding:250px 76px 280px;display:flex;flex-direction:column;justify-content:space-between}
-  .ms-top{display:flex;align-items:center;justify-content:space-between}
-  .ms-logo{height:104px;width:auto}
-  .ms-tag{background:#C8A260;color:#132D21;padding:16px 32px;border-radius:99px;font:800 30px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.08em;white-space:nowrap;width:max-content;flex-shrink:0}
-  .ms-card{background:#F7F3EA;color:#1C211D;border-radius:36px;padding:42px 44px;box-shadow:0 24px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:22px}
-  .ms-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
-  .ms-title-wrap{display:flex;align-items:center;gap:18px}
-  .ms-nv{flex:none;width:32px;height:32px;border:3px solid #A8372F;border-radius:6px;display:inline-flex;align-items:center;justify-content:center}
-  .ms-nv::after{content:'';width:14px;height:14px;border-radius:50%;background:#A8372F}
-  .ms-title{font:800 60px/1.05 'Bricolage Grotesque',sans-serif;color:#1C4130;letter-spacing:-.02em}
-  .ms-price{background:#1C4130;color:#F7F3EA;padding:18px 34px;border-radius:20px;font:800 48px/1 'Bricolage Grotesque',sans-serif;white-space:nowrap;flex-shrink:0}
-  .ms-desc{font:500 34px/1.38 Manrope,sans-serif;color:#4E564F}
-  .ms-foot{display:flex;align-items:center;justify-content:space-between;padding-top:20px;border-top:2px solid rgba(28,65,48,.14);font:700 28px/1 Manrope,sans-serif;color:#1C4130}
-  .ms-foot span:last-child{color:#9A7236}
+  .ms-story{width:1080px;height:1920px;background:#1C4130;color:#fff;display:flex;flex-direction:column;overflow:hidden;position:relative;font-family:Manrope,sans-serif}
+  .ms-photo{position:relative;height:1000px;width:100%;overflow:hidden;flex:none}
+  .ms-photo > img:first-child{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .ms-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.56) 0%,transparent 40%,rgba(28,65,48,.35) 100%)}
+  .ms-top{position:absolute;top:250px;left:64px;right:64px;z-index:2;display:flex;align-items:center;justify-content:space-between}
+  .ms-pill{background:#C8A260;color:#132D21;padding:18px 34px;border-radius:99px;font:800 30px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.06em;white-space:nowrap;width:max-content;flex-shrink:0}
+  .ms-logo{height:102px;width:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
+  .ms-body{flex:1;background:#1C4130;padding:54px 64px 280px;display:flex;flex-direction:column;justify-content:space-between}
+  .ms-h1{font:800 84px/1.04 'Bricolage Grotesque',sans-serif;color:#fff;letter-spacing:-.02em}
+  .ms-h1 span{color:#C8A260}
+  .ms-sub{font:500 38px/1.36 Manrope,sans-serif;color:rgba(247,243,234,.92)}
+  .ms-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;border-top:2px solid rgba(247,243,234,.2)}
+  .ms-cta{background:#C8A260;color:#132D21;padding:22px 40px;border-radius:99px;font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.04em;white-space:nowrap;width:max-content;flex-shrink:0}
+  .ms-url{font:600 28px/1 Manrope,sans-serif;color:rgba(247,243,234,.88);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -33,7 +30,7 @@
     <div class="tb-brand">
       <img src="../assets/img/logo-cream.png" alt="Grill & Chill">
       <div>
-        <strong>Promo Story · Matka Chicken Biryani</strong>
+        <strong>Story 02 · Matka Chicken Biryani</strong>
         <span>Story &bull; Exact size: 1080×1920 px (9:16)</span>
       </div>
     </div>
@@ -46,32 +43,25 @@
     <div class="grid">
       <div class="card-wrap">
         <div class="card-bar">
-          <span class="card-label">Story · Matka Biryani Spotlight <small>1080×1920</small></span>
+          <span class="card-label">Story 02 · Matka Biryani Spotlight <small>1080×1920</small></span>
           <button class="dl-btn" onclick="downloadCanvas('story-promo-matka', 'story-promo-matka.png')">Download PNG</button>
         </div>
         <div class="scaler story-scaler">
           <div id="story-promo-matka" class="canvas ms-story">
             <div class="safe-top">IG Top Safe Zone (Username / Progress)</div>
-            <img src="../assets/img/matka_daylight.jpg" class="ms-bg" alt="">
-            <div class="ms-scrim"></div>
-            <div class="ms-inner">
+            <div class="ms-photo">
+              <img src="../assets/img/matka_daylight.jpg" alt="">
               <div class="ms-top">
+                <span class="ms-pill">&#9733; TONIGHT'S PICK</span>
                 <img src="../assets/img/logo-cream.png" class="ms-logo" alt="Grill & Chill">
-                <span class="ms-tag">&#9733; TONIGHT'S PICK</span>
               </div>
-              <div class="ms-card">
-                <div class="ms-head">
-                  <div class="ms-title-wrap">
-                    <i class="ms-nv"></i>
-                    <h2 class="ms-title">Matka Chicken<br>Biryani</h2>
-                  </div>
-                  <div class="ms-price">₹350</div>
-                </div>
-                <p class="ms-desc">Sealed clay-pot biryani with 3 pcs tender spiced chicken &amp; raita. Also in Veg (₹290) &amp; Paneer (₹340).</p>
-                <div class="ms-foot">
-                  <span>CALL / WA: +91 89803 56776</span>
-                  <span>SWIGGY &bull; DINE-IN</span>
-                </div>
+            </div>
+            <div class="ms-body">
+              <h2 class="ms-h1">Matka Chicken<br>Biryani &mdash; <span>₹350</span></h2>
+              <p class="ms-sub">Slow-cooked in a clay pot with 3 pcs spiced chicken &amp; raita. Also in Veg (₹290) &amp; Paneer (₹340).</p>
+              <div class="ms-foot">
+                <span class="ms-cta">ORDER &bull; +91 89803 56776</span>
+                <span class="ms-url">grillandchill.in</span>
               </div>
             </div>
             <div class="safe-bot">IG Bottom Safe Zone (Send Message Bar)</div>
