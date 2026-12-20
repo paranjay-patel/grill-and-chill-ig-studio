@@ -8,6 +8,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
 <link rel="stylesheet" href="../assets/brand.css">
+<style>
+  .ct-post{width:1080px;height:1350px;position:relative;overflow:hidden;background:#132D21;font-family:Manrope,sans-serif}
+  .ct-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+  .ct-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(19,45,33,.6) 0%,transparent 28%,rgba(19,45,33,.45) 56%,rgba(19,45,33,.92) 100%)}
+  .ct-top{position:absolute;top:52px;left:56px;right:56px;display:flex;align-items:center;justify-content:space-between;z-index:2}
+  .ct-tag{background:#9A7236;color:#fff;padding:15px 30px;border-radius:99px;font:800 22px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.1em;white-space:nowrap;width:max-content;flex-shrink:0}
+  .ct-logo{height:92px;width:auto;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+  .ct-card{position:absolute;bottom:48px;left:48px;right:48px;z-index:2;background:#F7F3EA;color:#1C211D;border-radius:36px;padding:44px 48px;box-shadow:0 24px 60px rgba(0,0,0,.38);display:flex;flex-direction:column;gap:22px}
+  .ct-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+  .ct-title{font:800 54px/1.05 'Bricolage Grotesque',sans-serif;color:#1C4130;letter-spacing:-.02em}
+  .ct-price{background:#1C4130;color:#F7F3EA;padding:16px 28px;border-radius:20px;font:800 34px/1.1 'Bricolage Grotesque',sans-serif;text-align:right;white-space:nowrap;flex-shrink:0}
+  .ct-price small{display:block;font:600 18px/1.2 Manrope,sans-serif;color:#C8A260;letter-spacing:.06em;margin-bottom:4px}
+  .ct-desc{font:500 28px/1.42 Manrope,sans-serif;color:#4E564F}
+  .ct-chips{display:flex;flex-wrap:wrap;gap:12px}
+  .ct-chip{background:#EFE6D5;color:#1C4130;padding:12px 22px;border-radius:99px;font:700 22px/1 Manrope,sans-serif;white-space:nowrap}
+  .ct-foot{display:flex;align-items:center;justify-content:space-between;padding-top:20px;border-top:2px solid rgba(28,65,48,.14)}
+  .ct-cta{background:#1C4130;color:#F7F3EA;padding:18px 34px;border-radius:99px;font:800 22px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.05em;white-space:nowrap;width:max-content;flex-shrink:0}
+  .ct-url{font:700 22px/1 Manrope,sans-serif;color:#9A7236;white-space:nowrap}
+</style>
 </head>
 <body>
   <div class="toolbar">
@@ -30,18 +49,27 @@
           <button class="dl-btn" onclick="downloadCanvas('post-03-catering', 'post-03-catering.png')">Download PNG</button>
         </div>
         <div class="scaler post-scaler">
-          <div id="post-03-catering" class="canvas post">
-            <div class="p-photo">
-              <img src="../assets/img/catering_buffet_daylight.jpg" alt="">
-              <span class="p-badge bg-bronze">20 – 100 GUESTS</span>
-              <img src="../assets/img/logo-cream.png" class="p-logo" alt="Grill & Chill">
+          <div id="post-03-catering" class="canvas ct-post">
+            <img src="../assets/img/catering_buffet_daylight.jpg" class="ct-bg" alt="">
+            <div class="ct-scrim"></div>
+            <div class="ct-top">
+              <span class="ct-tag">20 &ndash; 100 GUESTS</span>
+              <img src="../assets/img/logo-cream.png" class="ct-logo" alt="Grill & Chill">
             </div>
-            <div class="p-body">
-              <h2 class="p-title">Small-Gathering<br>Catering in Surat</h2>
-              <p class="p-sub">Punjabi &amp; Indo-Chinese packages starting at ₹200/plate. Birthdays, house parties &amp; office meets.</p>
-              <div class="p-foot">
-                <div class="p-cta cta-forest"><span>BOOK ON WHATSAPP • 89803 56776</span></div>
-                <div class="p-url">grillandchill.in</div>
+            <div class="ct-card">
+              <div class="ct-head">
+                <h2 class="ct-title">Small-Gathering<br>Catering in Surat</h2>
+                <div class="ct-price"><small>STARTING AT</small>₹200/plate</div>
+              </div>
+              <p class="ct-desc">Freshly cooked Punjabi &amp; Indo-Chinese buffet packages for house parties, birthdays &amp; office meets.</p>
+              <div class="ct-chips">
+                <span class="ct-chip">Pure Veg &amp; Mix</span>
+                <span class="ct-chip">Hot-Case Setup</span>
+                <span class="ct-chip">Magdalla &bull; Vesu &bull; Piplod &bull; Adajan</span>
+              </div>
+              <div class="ct-foot">
+                <span class="ct-cta">BOOK ON WA &bull; +91 89803 56776</span>
+                <span class="ct-url">grillandchill.in</span>
               </div>
             </div>
           </div>
