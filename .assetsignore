@@ -1,6 +1,7 @@
 .git
 .gitignore
 README.md
+DESIGN_GUIDE.md
 open-studio.command
 wrangler.jsonc
 .DS_Store
