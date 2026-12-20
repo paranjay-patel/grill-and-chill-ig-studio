@@ -5,3 +5,5 @@ open-studio.command
 wrangler.jsonc
 .DS_Store
 Thumbs.db
+
+exports
