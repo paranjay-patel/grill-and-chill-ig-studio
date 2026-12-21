@@ -7,7 +7,7 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 ## 1. Already Created Content (Do Not Repeat As-Is)
 
 ### Menu Highlights (`menu/index.html`) — 14 Slides (`1080×1920`)
-- Permanent **"MENU" Highlight** covering all **137 dishes** (`01/14` Cover through `14/14` Sides & Beverages).
+- Permanent **"MENU" Highlight** covering all **138 dishes** (`01/14` Cover through `14/14` Sides & Beverages).
 
 ### Feed Posts (`posts/`) — 8 Posts (`1080×1350`)
 | # | File | Topic / Angle | Status |
@@ -16,7 +16,7 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 | **02** | `posts/veg-thali.html` | Veg. Panjabi Thali (`₹150`) + Mini Thali (`₹110`) | Ready |
 | **03** | `posts/catering.html` | Small-Gathering Catering (`20–100 Guests`, `₹200/plate`) | Ready |
 | **04** | `posts/tiffin.html` | Daily Tiffin Service (`₹899` Weekly / `₹3,299` Monthly) | Ready |
-| **05** | `posts/matka-biryani.html` | Matka Chicken Biryani (`₹350` + Veg/Paneer prices) | Ready |
+| **05** | `posts/matka-biryani.html` | Matka Chicken Biryani (`Half ₹210 / Full ₹350` + Veg/Paneer Half/Full) | Ready |
 | **06** | `posts/indo-chinese.html` | Wok-Tossed Indo-Chinese (`Paneer Chilli ₹170`, `Hakka Noodles ₹130`, `Chicken Triple Rice ₹280`) | Ready |
 | **07** | `posts/visit-us.html` | Dine-In & Takeaway Near VR Mall (`11–4 & 6–11 PM Daily`) | Ready |
 | **08** | `posts/nonveg-thali.html` | Non-Veg. Thali (`₹290` Complete Meal) | Ready |
@@ -25,7 +25,7 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 | # | File | Topic / Angle | Status |
 | :--- | :--- | :--- | :--- |
 | **S1** | `stories/swiggy-story.html` | Now Live on Swiggy + Clickable Link Sticker | Ready |
-| **S2** | `stories/matka-spotlight.html` | Matka Chicken Biryani (`₹350`) Tonight's Pick | Ready |
+| **S2** | `stories/matka-spotlight.html` | Matka Chicken Biryani (`Half ₹210 / Full ₹350`) Tonight's Pick | Ready |
 
 ---
 
