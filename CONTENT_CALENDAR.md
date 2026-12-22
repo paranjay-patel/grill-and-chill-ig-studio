@@ -16,7 +16,7 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 | **02** | `posts/veg-thali.html` | Veg. Panjabi Thali (`₹150`) + Mini Thali (`₹110`) | Ready |
 | **03** | `posts/catering.html` | Small-Gathering Catering (`20–100 Guests`, `₹200/plate`) | Ready |
 | **04** | `posts/tiffin.html` | Daily Tiffin Service (`₹899` Weekly / `₹3,299` Monthly) | Ready |
-| **05** | `posts/matka-biryani.html` | Matka Chicken Biryani (`Half ₹200 / Full ₹350` + Veg/Paneer Half/Full) | Ready |
+| **05** | `posts/matka-biryani.html` | Chicken Biryani (`Half ₹200 / Full ₹350` + Veg/Paneer Half/Full) | Ready |
 | **06** | `posts/indo-chinese.html` | Wok-Tossed Indo-Chinese (`Paneer Chilli ₹170`, `Hakka Noodles ₹130`, `Chicken Triple Rice ₹280`) | Ready |
 | **07** | `posts/visit-us.html` | Dine-In & Takeaway Near VR Mall (`11–4 & 6–11 PM Daily`) | Ready |
 | **08** | `posts/nonveg-thali.html` | Non-Veg. Thali (`₹290` Complete Meal) | Ready |
@@ -25,7 +25,7 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 | # | File | Topic / Angle | Status |
 | :--- | :--- | :--- | :--- |
 | **S1** | `stories/swiggy-story.html` | Now Live on Swiggy + Clickable Link Sticker | Ready |
-| **S2** | `stories/matka-spotlight.html` | Matka Chicken Biryani (`Half ₹200 / Full ₹350`) Tonight's Pick | Ready |
+| **S2** | `stories/matka-spotlight.html` | Chicken Biryani (`Half ₹200 / Full ₹350`) Tonight's Pick | Ready |
 
 ---
 
@@ -55,7 +55,7 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 - **Post Queue Order (Every ~3 days):**
   1. `posts/visit-us.html` *(Pin to profile so visitors see timings & VR Mall location immediately)*
   2. `posts/veg-thali.html` *(Tuesday Lunch — ₹150 Veg. Panjabi Thali)*
-  3. `posts/matka-biryani.html` *(Thursday Dinner — ₹350 Matka Chicken Biryani)*
+  3. `posts/matka-biryani.html` *(Thursday Dinner — ₹350 Chicken Biryani)*
   4. `posts/nonveg-thali.html` *(Weekend Lunch/Dinner — ₹290 Non-Veg. Thali)*
   5. `posts/indo-chinese.html` *(Thursday Evening — Wok-Tossed Cravings)*
   6. `posts/tiffin.html` *(Tuesday Lunch — Daily Tiffin ₹899 / ₹3,299)*
