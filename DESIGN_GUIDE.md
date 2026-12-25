@@ -21,7 +21,7 @@ Follow every rule below before generating or editing any HTML poster, Feed Post,
 - **Colors:**
   - Forest Green: `#1C4130` (Deep `#132D21`)
   - Warm Cream: `#F7F3EA` / `#EFE6D5`
-  - Bronze / Gold: `#9A7236` / `#C8A260`
+  - Bronze (stars on light cards): `#9A7236` · Bright Saffron Gold (badges & CTAs on dark green/photos): `#F2B632` with `#132D21` text
   - Swiggy Accent: `#FC8019`
   - Veg Indicator: `#2E7D4F` | Non-Veg Indicator: `#A8372F`
 - **Fonts:** `Bricolage Grotesque` (headings, prices, badges) & `Manrope` (body, descriptions).
