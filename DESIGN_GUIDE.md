@@ -77,3 +77,26 @@ Follow every rule below before generating or editing any HTML poster, Feed Post,
 - **Privacy / SEO:** Every HTML page must include `<meta name="robots" content="noindex, nofollow">`.
 - **Dashboard Hub (`index.html`):** Every new Feed Post or Promo Story must be added to `index.html` wrapped in `.hub-card-wrap[data-id="..."]` with the `○ Mark as Posted` button.
 - **Visual Verification:** After creating or editing any poster/story, render it in headless Chrome and inspect the image before pushing to `main` (Cloudflare Workers auto-deploys from `main`).
+
+---
+
+## 5. Poster Design System v2 (Single-Item Commercial Food Posters)
+In addition to the legacy Signature Split cards above (kept untouched), all new dish promotions use `assets/posters.css`:
+- **Strict 1-Item-Per-Poster Rule:** Each poster/story spotlights **1 single dish** with its matching single-dish studio photograph in `assets/img/dishes/<slug>.jpg`.
+- **Mandatory Visible Elements on Every Poster & Story:**
+  - Unmistakable **Item Name** (synced with `menu.json`) + exact **Price (`₹`)** inside a circular, double-ring, or scalloped starburst seal
+  - **Grill & Chill Logo** (`logo-cream.png` on dark backgrounds, `logo-forest.png` on gold/cream backgrounds)
+  - **Shop Location:** `Near VR Mall, Magdalla, Surat`
+  - **Phone Number:** `+91 89803 56776`
+  - **No `@grill.and.chill_`** handle on graphics; **no Zomato** anywhere (Swiggy only)
+- **8 Feed Poster Templates (`1080 × 1350 px`, `.poster.t1` .. `.t8`):**
+  - `T1` — Giant repeating yellow watermark word behind circular plate (Dark / Forest)
+  - `T2` — Saffron Gold or Forest top + smooth inline-SVG Cream bottom wave
+  - `T3` — Fiery ember spotlight hero (Crimson / Charcoal)
+  - `T4` — Wavy pattern + scalloped starburst seal + saffron corner splash
+  - `T5` — Deep emerald volumetric light-beam circular bowl + double-ring seal
+  - `T6` — Royal clay-pot Matka hero with Half/Full dual price seal
+  - `T7` — Split poster + giant vertical repeat word behind rounded skewer capsule (Gold / Cream)
+  - `T8` — Diagonal graphic ribbon + left stacked title / right dish + scalloped seal
+- **6 Promo Story Templates (`1080 × 1920 px`, `.story-poster.st1` .. `.st6`):** Vertical adaptations with `.sp-safe` padding (`268px` top, `298px` bottom) keeping all text, logo, price seal, CTA pill, phone, and Surat location strictly inside IG safe zones.
+- **`html-to-image` Export Safety:** Never use CSS `mask-image` (drops in Safari). Use circular `border-radius: 50%` plates, rounded capsules, or edge-matched `linear-gradient` scrims. Load `Anton`, `Bricolage Grotesque`, `Manrope`, and `Yellowtail` with `crossorigin="anonymous"`. All readable text `>= 30px`.

@@ -21,11 +21,39 @@ Master tracker for everything already designed (so we **never repeat topics**) p
 | **07** | `posts/visit-us.html` | Dine-In & Takeaway Near VR Mall (`11–4 & 6–11 PM Daily`) | Ready |
 | **08** | `posts/nonveg-thali.html` | Non-Veg. Thali (`₹290` Complete Meal) | Ready |
 
-### Promo Stories (`stories/`) — 2 Stories (`1080×1920`)
+### Promo Stories (`stories/`) — 13 Stories (`1080×1920`)
 | # | File | Topic / Angle | Status |
 | :--- | :--- | :--- | :--- |
 | **S1** | `stories/swiggy-story.html` | Now Live on Swiggy + Clickable Link Sticker | Ready |
 | **S2** | `stories/matka-spotlight.html` | Chicken Biryani (`Half ₹200 / Full ₹350`) Tonight's Pick | Ready |
+| **S3** | `stories/story-reshmi-tikka.html` | Chicken Reshmi Tikka (6 pcs) — `₹320` (Poster `st1`) | Ready |
+| **S4** | `stories/story-butter-chicken.html` | Butter Chicken (Boneless) — `Half ₹290 / Full ₹520` (Poster `st2`) | Ready |
+| **S5** | `stories/story-tandoori-leg.html` | Chicken Tandoori Leg (1 pc) — `₹170` (Poster `st3` Hero) | Ready |
+| **S6** | `stories/story-chicken-65.html` | Chicken 65 — `₹190` (Poster `st5`) | Ready |
+| **S7** | `stories/story-tikka-biryani.html` | Chicken Tikka Biryani — `Half ₹220 / Full ₹400` (Poster `st2` Matka Hero) | Ready |
+| **S8** | `stories/story-chicken-tikka-roll.html` | Chicken Tikka Roll — `₹150` (Poster `st6`) | Ready |
+| **S9** | `stories/story-full-tandoori.html` | Full Tandoori Chicken (1 pc) — `₹560` (Poster `st4` Charcoal Hero) | Ready |
+| **S10** | `stories/story-seekh-kebab.html` | Chicken Seekh Kebab (4 pcs) — `₹160` (Poster `st4` Forest) | Ready |
+| **S11** | `stories/story-paneer-chilli.html` | Paneer Chilli Dry/Gravy — `₹170` (Poster `st1` Pure Veg) | Ready |
+| **S12** | `stories/story-anda-biryani.html` | Anda Biryani — `₹150` (Poster `st5` Egg Special) | Ready |
+| **S13** | `stories/story-hakka-noodles.html` | Veg. Hakka Noodles — `₹130` (Poster `st6` Pure Veg) | Ready |
+
+### Single-Item Commercial Feed Posters (`posts/`, System v2) — 11 New Posters (`1080×1350`)
+| # | File | Dish Name & Price | Template | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **09** | `posts/chicken-reshmi-tikka.html` | Chicken Reshmi Tikka (6 pcs) — `₹320` | `T1 Dark` | Ready |
+| **10** | `posts/butter-chicken.html` | Butter Chicken (Boneless) — `Half ₹290 / Full ₹520` | `T2 Gold` | Ready |
+| **11** | `posts/chicken-tandoori-leg.html` | Chicken Tandoori Leg (1 pc) — `₹170` | `T3 Crimson` | Ready |
+| **12** | `posts/chicken-65.html` | Chicken 65 — `₹190` | `T5 Forest` | Ready |
+| **13** | `posts/chicken-tikka-biryani.html` | Chicken Tikka Biryani — `Half ₹220 / Full ₹400` | `T6 Umber` | Ready |
+| **14** | `posts/chicken-tikka-roll.html` | Chicken Tikka Roll — `₹150` | `T2 Forest` | Ready |
+| **15** | `posts/full-tandoori-chicken.html` | Full Tandoori Chicken (1 pc) — `₹560` | `T3 Charcoal` | Ready |
+| **16** | `posts/chicken-seekh-kebab.html` | Chicken Seekh Kebab (4 pcs) — `₹160` | `T1 Forest` | Ready |
+| **17** | `posts/paneer-chilli.html` | Paneer Chilli Dry/Gravy — `₹170` | `T7 Gold` | Ready |
+| **18** | `posts/anda-biryani.html` | Anda Biryani — `₹150` | `T4 Forest` | Ready |
+| **19** | `posts/veg-hakka-noodles.html` | Veg. Hakka Noodles — `₹130` | `T8 Gold` | Ready |
+
+*(Future queue once new dish photos are generated: **Paneer Angara**, **Paneer Tikka (6 pcs)**, **Chicken Chilli**, **Mutton Biryani**, and **Chicken Malai Tikka (6 pcs)**.)*
 
 ---
 
